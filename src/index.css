@@ -3,8 +3,6 @@
    host's CSS variables never reach it. Dark is the default (the host's default before
    it reports); `html[data-theme="light"]` is set from the SDK's `useHostTheme()`.
    The severity ramp is the one set of values the host does not yet formalise. */
-@import url('https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Geist:wght@400;500;600&display=swap');
-
 :root {
   color-scheme: dark;
   --accent-1: #ff7ab6;
