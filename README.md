@@ -11,8 +11,8 @@ overlay — are fed only by the bundler, and transpilation strips types without
 checking them. So an app could be green everywhere in the interface and still fail
 its own `tsc -b`.
 
-**Design of record:** [`TOOLS_ACTIVITY_SPEC`](https://github.com/immediately-run/docs)
-in the docs corpus. Read it before changing behaviour here; the closed decisions and
+**Design of record:** [`TOOLS_ACTIVITY_SPEC`](https://github.com/immediately-run/specifications/blob/main/content/specs/TOOLS_ACTIVITY_SPEC.mdx).
+Read it before changing behaviour here; the closed decisions and
 their rejected alternatives live in its Decisions section.
 
 ## Shape
